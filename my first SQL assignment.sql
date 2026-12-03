@@ -1,0 +1,12 @@
+SELECT * FROM lesson.`billionaires dataset`;
+select  firstName, gender, finalWorth, city from lesson.`billionaires dataset`;
+select * from lesson.`billionaires dataset` where country = "United States";
+select * from lesson.`billionaires dataset`where country in ('United States', 'Nigeria');
+select * from lesson.`billionaires dataset`where Gender = 'F';
+select COUNT(gender) from lesson.`billionaires dataset` where gender = "F";
+SELECT * from lesson.`billionaires dataset` order by finalWorth desc limit 10;
+select country, count(*) as Odogwus FROM lesson.`billionaires dataset` group by country order by Odogwus desc;
+select category, count(*) as chairmens from lesson.`billionaires dataset` group by category order by chairmens asc;
+select country, COUNT(*) as total_billionaires from lesson.`billionaires dataset`group by country order by total_billionaires desc limit 10;
+select country, sum(finalWorth) as total_final_worth from lesson.`billionaires dataset` group by country order by total_final_worth desc;
+select * from `billionaires dataset` where country = "Mexico";
